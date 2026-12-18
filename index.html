@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammed Gaussimi — small websites for small businesses</title>
 <meta name="description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Five samples from real businesses in Idaho.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23faf8f4'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' text-anchor='middle' fill='%2316150f'>M</text></svg>">
+<link rel="canonical" href="https://gaussimiritag-ux.github.io/">
+<meta name="theme-color" content="#faf8f4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gaussimiritag-ux.github.io/">
+<meta property="og:title" content="Mohammed Gaussimi — small websites for small businesses">
+<meta property="og:description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Five samples from real businesses in Idaho.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%2316150f'/><text x='32' y='45' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23faf8f4'>M</text><rect x='18' y='50' width='28' height='3' fill='%23a2401f'/></svg>">
 <style>
 @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/iserif.woff2) format('woff2')}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/iserif-italic.woff2) format('woff2')}
@@ -18,6 +25,9 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 .wrap{max-width:760px;margin:0 auto;padding:0 28px}
 a{color:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:9;text-decoration:none}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0}
 h1{font-size:clamp(38px,6.2vw,62px);line-height:1.06}
 h2{font-size:clamp(28px,3.6vw,36px);line-height:1.15}
@@ -82,6 +92,8 @@ footer a:hover{border-bottom:1px solid var(--accent)}
 @media (max-width:640px){
   .wrap{padding:0 20px}
   nav{display:none}
+  .topline .name{font-size:18px}
+  .hero h1{max-width:none}
   .hero{padding-top:44px;padding-bottom:40px}
   section{padding-block:44px}
   .price{grid-template-columns:1fr}
@@ -93,6 +105,7 @@ footer a:hover{border-bottom:1px solid var(--accent)}
 </style>
 </head>
 <body>
+<a class="skip" href="#work">Skip to the work</a>
 
 <header class="top">
   <div class="wrap">
@@ -209,7 +222,7 @@ footer a:hover{border-bottom:1px solid var(--accent)}
   <div class="wrap">
     <p class="label">About</p>
     <h2>One person, not an agency.</h2>
-    <p class="lead">I am Mohammed Gaussimi. I live in Marrakech, Morocco, and I build small websites for small businesses, mostly in the United States. I work in English, by email.</p>
+    <p class="lead">I am Mohammed Gaussimi. I live in Guéliz, in Marrakech, Morocco, and I build small websites for small businesses, mostly in the United States. I work in English, by email.</p>
     <p class="lead">The person who answers your email is the person who builds the page. That is the whole studio.</p>
     <p style="margin-top:30px"><a class="btn" href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></p>
   </div>
@@ -229,7 +242,7 @@ footer a:hover{border-bottom:1px solid var(--accent)}
     <div class="row">
       <div>
         <div class="name" style="font-size:18px">Mohammed Gaussimi</div>
-        <div class="small muted">Marrakech, Morocco · works in English</div>
+        <div class="small muted">Guéliz, Marrakech, Morocco · works in English</div>
       </div>
       <div class="small"><a href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></div>
     </div>
