@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Gaussimi — small websites for small businesses</title>
+<meta name="description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Five samples from real businesses in Idaho.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23faf8f4'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' text-anchor='middle' fill='%2316150f'>M</text></svg>">
+<style>
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/iserif.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/iserif-italic.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter.woff2) format('woff2')}
+:root{
+  --paper:#faf8f4; --ink:#16150f; --muted:#6b675c; --rule:#ded9cd; --accent:#a2401f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px}
+a{color:inherit}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(38px,6.2vw,62px);line-height:1.06}
+h2{font-size:clamp(28px,3.6vw,36px);line-height:1.15}
+h3{font-size:23px;line-height:1.25}
+p{margin:0 0 18px}
+.muted{color:var(--muted)}
+.small{font-size:15px}
+.label{font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+header.top{padding:26px 0 0}
+.topline{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.name{font-family:'Instrument Serif',Georgia,serif;font-size:20px}
+.name span{color:var(--muted);font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-left:10px}
+nav a{text-decoration:none;font-size:14.5px;color:var(--muted);margin-left:20px}
+nav a:hover{color:var(--ink)}
+hr.rule{border:0;border-top:1px solid var(--rule);margin:22px 0 0}
+
+.hero{padding-top:64px;padding-bottom:56px}
+.hero h1{max-width:15em}
+.hero .sub{font-size:clamp(18px,2.3vw,21px);color:#33302a;max-width:30em;margin-top:26px}
+.hero .cta{margin-top:34px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:14px 22px;border-radius:2px;font-size:16px;font-weight:500}
+.btn:hover{background:var(--accent)}
+.arrowlink{text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px;font-size:16px}
+.arrowlink:hover{color:var(--accent)}
+
+section{padding-block:56px;border-top:1px solid var(--rule)}
+section h2{margin-bottom:26px}
+.lead{font-size:clamp(18px,2.2vw,20px);max-width:32em}
+
+.work article{padding:26px 0;border-top:1px solid var(--rule)}
+.work article:first-of-type{border-top:0;padding-top:6px}
+.work .head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.work .place{font-size:14px;color:var(--muted);letter-spacing:.02em}
+.work dl{margin:14px 0 0;display:grid;grid-template-columns:112px 1fr;gap:6px 18px;font-size:15.5px}
+.work dt{color:var(--muted);font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;padding-top:3px}
+.work dd{margin:0}
+.work .see{margin-top:14px;font-size:15px}
+.work .see a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(162,64,31,.35)}
+.work .see a:hover{border-bottom-color:var(--accent)}
+
+.price{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule)}
+.price div{padding:26px 24px}
+.price > div + div{border-left:1px solid var(--rule)}
+.price .num{font-family:'Instrument Serif',Georgia,serif;font-size:42px;line-height:1;margin:10px 0 6px}
+.price p{margin:0;font-size:15px;color:var(--muted)}
+.price .what{font-size:15px;color:var(--muted);margin-top:22px;max-width:36em}
+
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;padding:16px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:34px 1fr;gap:16px;font-size:16.5px}
+.steps li:first-child{border-top:0}
+.steps li::before{content:counter(s);font-family:'Instrument Serif',Georgia,serif;font-size:20px;color:var(--accent)}
+
+.note{background:#f3efe6;border-left:2px solid var(--accent);padding:22px 24px;font-size:15.5px;color:#3a362e}
+.note p:last-child{margin:0}
+
+footer{padding-block:52px 64px;border-top:1px solid var(--rule)}
+footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+footer a{color:var(--accent);text-decoration:none}
+footer a:hover{border-bottom:1px solid var(--accent)}
+
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  nav{display:none}
+  .hero{padding-top:44px;padding-bottom:40px}
+  section{padding-block:44px}
+  .price{grid-template-columns:1fr}
+  .price > div + div{border-left:0;border-top:1px solid var(--rule)}
+  .work dl{grid-template-columns:1fr;gap:2px 0}
+  .work dt{padding-top:10px}
+  .btn{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="topline">
+      <div class="name">Mohammed Gaussimi<span>Websites</span></div>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#price">Price</a>
+        <a href="#about">About</a>
+        <a href="#contact">Email me</a>
+      </nav>
+    </div>
+    <hr class="rule">
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>A one-page website that loads on a phone and says what you do.</h1>
+  <p class="sub">I build them by hand, one at a time. Five days, one flat price, and nothing goes live until you have seen it.</p>
+  <div class="cta">
+    <a class="btn" href="mailto:guassimimohamed35@gmail.com">Email me</a>
+    <a class="arrowlink" href="#work">See five I built for real businesses</a>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <p class="label">Work</p>
+    <h2>Five pages, five businesses that did not ask for them.</h2>
+    <p class="lead muted">Each of these is a real business in Idaho with a real problem on its website. I rebuilt the page as a sample, from the information and the photographs they publish themselves.</p>
+
+    <div class="work">
+      <article>
+        <div class="head"><h3>Peak Roofing</h3><div class="place">Nampa, Idaho</div></div>
+        <dl>
+          <dt>What was wrong</dt><dd>The homepage sent 1.4&nbsp;MB of code to a phone before anything appeared.</dd>
+          <dt>The rebuild</dt><dd>9&nbsp;KB of code, with the phone number, the hours and the review score on the first screen.</dd>
+        </dl>
+        <div class="see"><a href="https://gaussimiritag-ux.github.io/peak-roofing/">See the sample</a></div>
+      </article>
+
+      <article>
+        <div class="head"><h3>Adam Roe Painting</h3><div class="place">Meridian, Idaho</div></div>
+        <dl>
+          <dt>What was wrong</dt><dd>On a phone, a cookie banner covered the whole first screen, so the first thing a customer saw was a consent box.</dd>
+          <dt>The rebuild</dt><dd>No banner. Their own photograph first, the phone number one tap away.</dd>
+        </dl>
+        <div class="see"><a href="https://gaussimiritag-ux.github.io/adam-roe-painting/">See the sample</a></div>
+      </article>
+
+      <article>
+        <div class="head"><h3>M3 Roofing and Exteriors</h3><div class="place">Nampa, Idaho</div></div>
+        <dl>
+          <dt>What was wrong</dt><dd>The footer of the homepage still printed unrendered template code instead of a year.</dd>
+          <dt>The rebuild</dt><dd>A clean footer, and the 24-hour phone number, financing and service area stated up front.</dd>
+        </dl>
+        <div class="see"><a href="https://gaussimiritag-ux.github.io/m3-roofing/">See the sample</a></div>
+      </article>
+
+      <article>
+        <div class="head"><h3>Neat Neighbor Cleaning</h3><div class="place">Boise, Idaho</div></div>
+        <dl>
+          <dt>What was wrong</dt><dd>The big photograph at the top never loaded on a phone, leaving a gray box with the logo above and below it.</dd>
+          <dt>The rebuild</dt><dd>A photo that loads, and the three cleaning prices on the first screen instead of four taps in.</dd>
+        </dl>
+        <div class="see"><a href="https://gaussimiritag-ux.github.io/neat-neighbor/">See the sample</a></div>
+      </article>
+
+      <article>
+        <div class="head"><h3>Emerald Roofing Group</h3><div class="place">Nampa and Boise, Idaho</div></div>
+        <dl>
+          <dt>What was wrong</dt><dd>845&nbsp;KB of code for a single page.</dd>
+          <dt>The rebuild</dt><dd>9&nbsp;KB, both offices and the licence number kept, the phone number at the top of every screen.</dd>
+        </dl>
+        <div class="see"><a href="https://gaussimiritag-ux.github.io/emerald-roofing/">See the sample</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <p class="label">Price</p>
+    <h2>Two prices. No packages, no retainer.</h2>
+    <div class="price">
+      <div>
+        <div class="label">One page</div>
+        <div class="num">$180</div>
+        <p>Delivered in five days.</p>
+      </div>
+      <div>
+        <div class="label">Three pages</div>
+        <div class="num">$320</div>
+        <p>For a business that needs more than one.</p>
+      </div>
+    </div>
+    <p class="what">A page is written and built by hand: your services, your hours, your phone number, your photographs, and a button that calls you. It works on a phone, it loads in about a second, and it can sit on your own domain or on hosting I set up. You see it before anything goes live.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="label">How it works</p>
+    <h2>Three steps, all by email.</h2>
+    <ol class="steps">
+      <li>You email me and tell me the business, the town, and the phone number.</li>
+      <li>I ask a few questions and write the page. Nothing to install, no meeting, no call needed.</li>
+      <li>Five days later you get a link. You say yes, or you tell me what to change.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="label">About</p>
+    <h2>One person, not an agency.</h2>
+    <p class="lead">I am Mohammed Gaussimi. I live in Marrakech, Morocco, and I build small websites for small businesses, mostly in the United States. I work in English, by email.</p>
+    <p class="lead">The person who answers your email is the person who builds the page. That is the whole studio.</p>
+    <p style="margin-top:30px"><a class="btn" href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="note">
+      <p><strong>About the samples above.</strong> Those five pages were built without being asked, for real businesses, from the information and photographs each business publishes on its own site. None of them is a client, none of them asked for the page, and any of them can have it taken down by asking.</p>
+      <p>There are no testimonials on this page, no client logos and no photographs of a team, because I have not had a paying client yet. The work is the argument.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <div class="name" style="font-size:18px">Mohammed Gaussimi</div>
+        <div class="small muted">Marrakech, Morocco · works in English</div>
+      </div>
+      <div class="small"><a href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
