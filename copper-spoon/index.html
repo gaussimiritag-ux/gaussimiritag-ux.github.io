@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Copper Spoon, East 6th, Austin</title>
+<meta name="description" content="A forty-seat restaurant on East 6th in Austin. Six dishes, written each morning after the market. Dinner Tuesday to Sunday.">
+<meta name="theme-color" content="#070b0c">
+<link rel="preload" href="fonts/iserif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/room.jpg" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070b0c'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23d8a55f'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="s.css">
+</head>
+<body>
+
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="top">
+  <a class="mark" href="#top">The Copper Spoon</a>
+  <a class="book" href="#visit">Reservations</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <figure class="frame reveal">
+      <img src="img/room.jpg" alt="A table laid for dinner under a hanging lamp, the rest of the room dark behind it" width="1600" height="2400">
+    </figure>
+    <p class="caption">The room, before service</p>
+  </section>
+
+  <section class="statement">
+    <div class="col">
+      <h1>Six dishes, cooked in the room you sit in.</h1>
+      <p class="lede">Forty seats on East 6th. The menu is written each morning, after the market, and it is short on purpose.</p>
+      <p class="more"><a href="#menu">The menu</a></p>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="col">
+      <p class="label">The menu</p>
+      <ol class="dishes">
+        <li>
+          <span class="n">Bread and cultured butter</span><span class="p">$9</span>
+          <span class="d">Baked at four, served warm, with sea salt.</span>
+        </li>
+        <li>
+          <span class="n">Burnt cabbage</span><span class="p">$14</span>
+          <span class="d">Anchovy butter, lemon and breadcrumbs, from the wood oven.</span>
+        </li>
+        <li>
+          <span class="n">Hand-cut pasta</span><span class="p">$21</span>
+          <span class="d">Brown butter, parmesan, black pepper. Rolled in the morning, finished in four minutes.</span>
+        </li>
+        <li>
+          <span class="n">Half chicken</span><span class="p">$27</span>
+          <span class="d">Bread sauce, and potatoes if you order them. Enough for two.</span>
+        </li>
+        <li>
+          <span class="n">Whole fish, charred</span><span class="p">$32</span>
+          <span class="d">Herb oil and lemon. Serves one, or two with the potatoes.</span>
+        </li>
+        <li>
+          <span class="n">Chocolate tart</span><span class="p">$12</span>
+          <span class="d">Crème fraîche and a little salt. Made in the morning.</span>
+        </li>
+      </ol>
+      <p class="note">Prices in dollars, before tax. The kitchen closes at 10.30 pm, and four tables are held for walk-ins each night.</p>
+    </div>
+  </section>
+
+  <section class="room">
+    <figure class="frame reveal">
+      <img src="img/pass.jpg" alt="A plate set down on a wooden table under a small lamp, a glass of amber wine beside it" width="1600" height="2400" loading="lazy">
+    </figure>
+    <p class="caption">The pass, at nine</p>
+    <div class="col">
+      <h2>The cooking</h2>
+      <p>The kitchen is open to the room, so you watch it happen. Nothing is plated before you order, and the room is lit by candles and one lamp over the long table by the windows.</p>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="col">
+      <h2>Reservations</h2>
+      <p class="lede">Call, or write. Tables are held for up to six. For a larger party, call and ask for the long table.</p>
+      <p class="phone"><a href="tel:+15125550143">(512) 555-0143</a></p>
+      <p class="mail"><a href="mailto:guassimimohamed35@gmail.com?subject=Table%20at%20The%20Copper%20Spoon">Email for a table</a></p>
+      <dl class="hours">
+        <div><dt>Dinner</dt><dd>Tuesday to Sunday<br>5.30 pm until late</dd></div>
+        <div><dt>Lunch</dt><dd>Fridays<br>11.30 am to 2 pm</dd></div>
+        <div><dt>Closed</dt><dd>Mondays and public holidays</dd></div>
+      </dl>
+      <p class="addr">1412 East 6th Street<br>Austin, Texas 78702<br>
+        <a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=1412%20East%206th%20Street%20Austin%20Texas%2078702" target="_blank" rel="noopener">Directions</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="col">
+    <p>A demonstration page for a restaurant that does not exist. The name, address, phone, menu and prices are invented; the enquiry links reach the studio that built it. Photographs from Pexels, credited in <a href="CREDITS.md">CREDITS.md</a>.</p>
+    <p class="sig">Built by Mohammed Gaussimi, Marrakesh</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var frames = [].slice.call(document.querySelectorAll('.reveal'));
+  if (reduce || !('IntersectionObserver' in window)) { frames.forEach(function(f){f.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -12% 0px', threshold:0.12});
+  frames.forEach(function(f){ io.observe(f); });
+})();
+</script>
+</body>
+</html>
