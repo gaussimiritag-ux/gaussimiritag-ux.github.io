@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammed Gaussimi — small websites for small businesses</title>
-<meta name="description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Five samples from real businesses in Idaho.">
+<meta name="description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Six demo sites and seven rebuilt pages, each shown as it renders on a phone.">
 <link rel="canonical" href="https://gaussimiritag-ux.github.io/">
 <meta name="theme-color" content="#faf8f4">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gaussimiritag-ux.github.io/">
 <meta property="og:title" content="Mohammed Gaussimi — small websites for small businesses">
-<meta property="og:description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Five samples from real businesses in Idaho.">
+<meta property="og:description" content="One-page websites for small businesses, built by hand. $180, delivered in five days. Six demo sites and seven rebuilt pages, each shown as it renders on a phone.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%2316150f'/><text x='32' y='45' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23faf8f4'>M</text><rect x='18' y='50' width='28' height='3' fill='%23a2401f'/></svg>">
 <style>
@@ -89,6 +89,27 @@ footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;a
 footer a{color:var(--accent);text-decoration:none}
 footer a:hover{border-bottom:1px solid var(--accent)}
 
+.wrap.wide{max-width:1080px}
+.group{margin-top:44px}
+.grouphead{max-width:44em;margin-bottom:22px}
+.gtitle{font-size:26px;margin-bottom:6px}
+.gsub{margin:0;font-size:15.5px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 16px}
+.card{display:block;text-decoration:none}
+.shot{display:block;background:#fff;border:1px solid var(--rule);border-radius:9px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(22,21,15,.06), 0 14px 28px -20px rgba(22,21,15,.55)}
+.shot img{display:block;width:100%;height:auto}
+.cname{display:block;font-family:'Instrument Serif',Georgia,serif;font-size:19px;line-height:1.2;margin-top:13px}
+.cplace{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.cline{display:block;font-size:14px;line-height:1.45;color:#33302a;margin-top:7px}
+.cgo{display:block;font-size:13px;color:var(--accent);margin-top:9px;border-bottom:1px solid rgba(162,64,31,.35);padding-bottom:2px;width:max-content}
+.card:hover .cname,.card:hover .cgo{color:#7d2f13}
+.card:hover .shot{border-color:#c9c2b3}
+@media (min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:34px 24px}}
+@media (min-width:1000px){.group.demos .grid{grid-template-columns:repeat(3,1fr)}
+.group.samples .grid{grid-template-columns:repeat(4,1fr)}
+.grid{gap:38px 26px}}
+
 @media (max-width:640px){
   .wrap{padding:0 20px}
   nav{display:none}
@@ -101,6 +122,10 @@ footer a:hover{border-bottom:1px solid var(--accent)}
   .work dl{grid-template-columns:1fr;gap:2px 0}
   .work dt{padding-top:10px}
   .btn{width:100%;text-align:center}
+  .grid{gap:22px 12px}
+  .cname{font-size:17px}
+  .cline{font-size:13px}
+  .gtitle{font-size:22px}
 }
 </style>
 </head>
@@ -127,61 +152,123 @@ footer a:hover{border-bottom:1px solid var(--accent)}
   <p class="sub">I build them by hand, one at a time. Five days, one flat price, and nothing goes live until you have seen it.</p>
   <div class="cta">
     <a class="btn" href="mailto:guassimimohamed35@gmail.com">Email me</a>
-    <a class="arrowlink" href="#work">See five I built for real businesses</a>
+    <a class="arrowlink" href="#work">See all thirteen pages</a>
   </div>
 </div>
 
 <section id="work">
-  <div class="wrap">
+  <div class="wrap wide">
     <p class="label">Work</p>
-    <h2>Five pages, five businesses that did not ask for them.</h2>
-    <p class="lead muted">Each of these is a real business in Idaho with a real problem on its website. I rebuilt the page as a sample, from the information and the photographs they publish themselves.</p>
+    <h2>Thirteen pages, built one at a time.</h2>
+    <p class="lead muted">Every one is a single page, built to be read on a phone: what the business does, what it costs, when it is open, and a way to reach it. Each picture below is the page as it renders, not a mock-up.</p>
 
-    <div class="work">
-      <article>
-        <div class="head"><h3>Peak Roofing</h3><div class="place">Nampa, Idaho</div></div>
-        <dl>
-          <dt>What was wrong</dt><dd>A full scroll through their homepage pulled in more than 15&nbsp;MB on a phone, against about 0.54&nbsp;MB for the sample.</dd>
-          <dt>The rebuild</dt><dd>The phone number, the hours and the review score on the first screen.</dd>
-        </dl>
-        <div class="see"><a href="https://gaussimiritag-ux.github.io/peak-roofing/">See the sample</a></div>
-      </article>
+    <div class="group demos">
+      <div class="grouphead">
+        <h3 class="gtitle">Six demo sites</h3>
+        <p class="gsub">Businesses I invented, one for each trade, built to show what the work looks like when there is no client yet. Photography is free-licence stock, credited in each project.</p>
+      </div>
+      <div class="grid">
+        <a class="card" href="https://gaussimiritag-ux.github.io/marlowe-and-vine/">
+          <span class="shot"><img src="shots/marlowe-and-vine.jpg" alt="Marlowe and Vine - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Marlowe &amp; Vine</span>
+          <span class="cplace">Clothing shop · Portland, Oregon</span>
+          <span class="cline">A short rail, six makers, and alterations done in house. A fitting is requested by email.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/the-copper-spoon/">
+          <span class="shot"><img src="shots/the-copper-spoon.jpg" alt="The Copper Spoon - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">The Copper Spoon</span>
+          <span class="cplace">Restaurant · Austin, Texas</span>
+          <span class="cline">The week's menu with prices, then a table request that arrives as an email the kitchen can answer.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/the-linden-inn/">
+          <span class="shot"><img src="shots/the-linden-inn.jpg" alt="The Linden Inn - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">The Linden Inn</span>
+          <span class="cplace">Inn · Hudson, New York</span>
+          <span class="cline">Ten rooms with nightly rates, breakfast included, and the ten-minute walk from the train.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/fade-room/">
+          <span class="shot"><img src="shots/fade-room.jpg" alt="Fade Room - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Fade Room</span>
+          <span class="cplace">Barbershop · Columbus, Ohio</span>
+          <span class="cline">Prices, walk-in hours, and a chair booked in two taps from a phone.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/still-point/">
+          <span class="shot"><img src="shots/still-point.jpg" alt="Still Point - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Still Point</span>
+          <span class="cplace">Yoga studio · Asheville, North Carolina</span>
+          <span class="cline">Twelve classes a week, drop-in prices, and a mat held by email.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/brightwater-dental/">
+          <span class="shot"><img src="shots/brightwater-dental.jpg" alt="Brightwater Dental - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Brightwater Dental</span>
+          <span class="cplace">Dentist · Boise, Idaho</span>
+          <span class="cline">Treatments priced before insurance, Saturday hours, and an appointment request.</span>
+          <span class="cgo">See the page</span>
+        </a>
+      </div>
+    </div>
 
-      <article>
-        <div class="head"><h3>Adam Roe Painting</h3><div class="place">Meridian, Idaho</div></div>
-        <dl>
-          <dt>What was wrong</dt><dd>On a phone, a cookie banner covered the whole first screen, so the first thing a customer saw was a consent box.</dd>
-          <dt>The rebuild</dt><dd>No banner. Their own photograph first, the phone number one tap away.</dd>
-        </dl>
-        <div class="see"><a href="https://gaussimiritag-ux.github.io/adam-roe-painting/">See the sample</a></div>
-      </article>
-
-      <article>
-        <div class="head"><h3>M3 Roofing and Exteriors</h3><div class="place">Nampa, Idaho</div></div>
-        <dl>
-          <dt>What was wrong</dt><dd>The footer of the homepage still printed unrendered template code instead of a year.</dd>
-          <dt>The rebuild</dt><dd>A clean footer, and the 24-hour phone number, financing and service area stated up front.</dd>
-        </dl>
-        <div class="see"><a href="https://gaussimiritag-ux.github.io/m3-roofing/">See the sample</a></div>
-      </article>
-
-      <article>
-        <div class="head"><h3>Neat Neighbor Cleaning</h3><div class="place">Boise, Idaho</div></div>
-        <dl>
-          <dt>What was wrong</dt><dd>The big photograph at the top never loaded on a phone, leaving a gray box with the logo above and below it.</dd>
-          <dt>The rebuild</dt><dd>A photo that loads, and the three cleaning prices on the first screen instead of four taps in.</dd>
-        </dl>
-        <div class="see"><a href="https://gaussimiritag-ux.github.io/neat-neighbor/">See the sample</a></div>
-      </article>
-
-      <article>
-        <div class="head"><h3>Emerald Roofing Group</h3><div class="place">Nampa and Boise, Idaho</div></div>
-        <dl>
-          <dt>What was wrong</dt><dd>A single page that pulled in more than 13&nbsp;MB on a phone, against about 0.54&nbsp;MB for the sample.</dd>
-          <dt>The rebuild</dt><dd>Both offices and the licence number kept, the phone number at the top of every screen.</dd>
-        </dl>
-        <div class="see"><a href="https://gaussimiritag-ux.github.io/emerald-roofing/">See the sample</a></div>
-      </article>
+    <div class="group samples">
+      <div class="grouphead">
+        <h3 class="gtitle">Seven sample pages</h3>
+        <p class="gsub">Real businesses in Idaho, rebuilt without being asked, from the information each business publishes on its own site. Each one carries a notice at the top saying it is not their site.</p>
+      </div>
+      <div class="grid">
+        <a class="card" href="https://gaussimiritag-ux.github.io/peak-roofing/">
+          <span class="shot"><img src="shots/peak-roofing.jpg" alt="Peak Roofing - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Peak Roofing</span>
+          <span class="cplace">Roofing · Nampa, Idaho</span>
+          <span class="cline">15&nbsp;MB on a phone rebuilt to 0.5&nbsp;MB, with the phone number on the first screen.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/adam-roe-painting/">
+          <span class="shot"><img src="shots/adam-roe-painting.jpg" alt="Adam Roe Painting - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Adam Roe Painting</span>
+          <span class="cplace">Painting · Meridian, Idaho</span>
+          <span class="cline">A cookie banner covered the whole first screen; the rebuild opens on the work and the number.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/m3-roofing/">
+          <span class="shot"><img src="shots/m3-roofing.jpg" alt="M3 Roofing and Exteriors - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">M3 Roofing and Exteriors</span>
+          <span class="cplace">Roofing · Nampa, Idaho</span>
+          <span class="cline">Template code in the footer, replaced by the 24-hour number, financing and the service area.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/neat-neighbor/">
+          <span class="shot"><img src="shots/neat-neighbor.jpg" alt="Neat Neighbor Cleaning - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Neat Neighbor Cleaning</span>
+          <span class="cplace">House cleaning · Boise, Idaho</span>
+          <span class="cline">A hero photograph that never loaded, replaced by three prices on the first screen.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/emerald-roofing/">
+          <span class="shot"><img src="shots/emerald-roofing.jpg" alt="Emerald Roofing Group - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Emerald Roofing Group</span>
+          <span class="cplace">Roofing · Treasure Valley, Idaho</span>
+          <span class="cline">13&nbsp;MB rebuilt to 0.5&nbsp;MB, with both offices and the licence number kept.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/burris-lawn/">
+          <span class="shot"><img src="shots/burris-lawn.jpg" alt="Burris Lawn Co. - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Burris Lawn Co.</span>
+          <span class="cplace">Lawn care · Boise, Idaho</span>
+          <span class="cline">Seven-day lawn care with the phone number pinned to the bottom of every screen.</span>
+          <span class="cgo">See the page</span>
+        </a>
+        <a class="card" href="https://gaussimiritag-ux.github.io/gurr-brothers/">
+          <span class="shot"><img src="shots/gurr-brothers.jpg" alt="Gurr Brothers Roofing - the page as it looks on a phone" width="780" height="1560" loading="lazy"></span>
+          <span class="cname">Gurr Brothers Roofing</span>
+          <span class="cplace">Roofing · Nampa, Idaho</span>
+          <span class="cline">A leak-at-midnight page: the 24-hour number is the first thing on the screen.</span>
+          <span class="cgo">See the page</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -231,7 +318,7 @@ footer a:hover{border-bottom:1px solid var(--accent)}
 <section>
   <div class="wrap">
     <div class="note">
-      <p><strong>About the samples above.</strong> Those five pages were built without being asked, for real businesses, from the information and photographs each business publishes on its own site. None of them is a client, none of them asked for the page, and any of them can have it taken down by asking.</p>
+      <p><strong>About these pages.</strong> The six demo sites are invented businesses: the names, addresses, phone numbers and prices are made up, and the photographs are free-licence stock with the source recorded in each project. The seven sample pages were built without being asked, for real businesses, from the information each business publishes on its own site. None of them is a client, and any of them can have their page taken down by asking.</p>
       <p>There are no testimonials on this page, no client logos and no photographs of a team, because I have not had a paying client yet. The work is the argument.</p>
     </div>
   </div>
