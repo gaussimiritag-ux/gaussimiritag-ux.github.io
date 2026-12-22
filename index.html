@@ -1,171 +1,246 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammed Gaussimi — one-page websites for small businesses</title>
-<meta name="description" content="One-page websites for small businesses, built by hand. $180 and five days for one page, $320 for three. Six demo sites and seven sample pages, each shown as it renders.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gaussimi — one-page websites for small businesses</title>
+<meta name="description" content="One-page websites for small businesses in the United States. Five live pages to look at, built in five days for $180.">
+<meta name="theme-color" content="#0C0D0B">
 <link rel="canonical" href="https://gaussimiritag-ux.github.io/">
-<meta name="theme-color" content="#0c0c0b">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gaussimiritag-ux.github.io/">
-<meta property="og:title" content="Mohammed Gaussimi — one-page websites for small businesses">
-<meta property="og:description" content="One page, five days, $180. Built by hand, one at a time.">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23f2efe8'%3EM%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="s.css">
+<meta property="og:title" content="Gaussimi — one-page websites for small businesses">
+<meta property="og:description" content="One page, five days, $180. Five live pages to look at.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/demo.css">
+<style>
+  /* portfolio only */
+  .pf-top{padding-top:calc(96px + env(safe-area-inset-top))}
+  .pf-hero{padding-bottom:clamp(40px,7vw,72px)}
+  .pf-hero .display{max-width:14ch}
+  .pf-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.6rem;font-size:.78rem;letter-spacing:.02em;color:rgba(244,239,230,.62)}
+  .pf-meta span{display:flex;align-items:center;gap:.45rem}
+  .pf-meta i{width:5px;height:5px;border-radius:50%;background:var(--copper);flex:none}
+
+  .pf-work{padding-block:clamp(48px,9vw,96px) clamp(40px,7vw,80px)}
+  .pf-item{display:grid;gap:1.4rem;padding-block:clamp(36px,6vw,64px);border-top:1px solid var(--line)}
+  .pf-item:first-of-type{border-top:0;padding-top:clamp(24px,4vw,40px)}
+  @media(min-width:880px){
+    .pf-item{grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+    .pf-item:nth-child(even) .pf-shot{order:2}
+  }
+  .pf-shot{display:block;position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--ink-2);box-shadow:0 24px 60px -30px rgba(0,0,0,.9)}
+  .pf-shot img{width:100%;height:auto;display:block;transition:transform .5s var(--ease)}
+  .pf-shot:hover img{transform:scale(1.015)}
+  .pf-n{font-size:.72rem;letter-spacing:.16em;color:var(--copper);font-weight:600}
+  .pf-item h2{margin-top:.5rem;font-size:clamp(1.6rem,5.2vw,2.3rem);line-height:1.03;letter-spacing:-.03em;font-weight:600}
+  .pf-type{margin-top:.5rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .pf-item p.pf-desc{margin-top:1rem;color:rgba(244,239,230,.76);max-width:38ch}
+  .pf-link{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--copper);font-weight:600}
+  .pf-link::after{content:"→";transition:transform .26s var(--ease)}
+  .pf-link:hover::after{transform:translateX(4px)}
+
+  .pf-price{background:var(--bone);color:var(--ink);border-radius:22px;overflow:hidden;margin-block:clamp(24px,5vw,48px)}
+  .pf-price .in{padding:clamp(26px,4.4vw,52px);display:grid;gap:clamp(24px,4vw,48px)}
+  @media(min-width:880px){.pf-price .in{grid-template-columns:1.05fr .95fr;align-items:start}}
+  .pf-price .eyebrow{color:#5A564E}
+  .pf-price h2{font-size:clamp(1.8rem,5.4vw,2.9rem);line-height:1.02;letter-spacing:-.032em;margin-top:1rem}
+  .pf-price h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--copper)}
+  .pf-price p{color:#4A463F;margin-top:1rem;max-width:36ch}
+  .pf-list{margin:0;padding:0;list-style:none;display:grid;gap:.7rem;font-size:1rem;color:#3B3833}
+  .pf-list li{display:flex;gap:.6rem;align-items:flex-start}
+  .pf-list li::before{content:"✓";color:var(--copper);font-weight:700;flex:none}
+  .pf-price .btn{background:var(--ink);color:var(--bone);margin-top:1.6rem}
+  .pf-price .btn:hover{background:#22241F;transform:translateY(-2px)}
+  .pf-note{font-size:.82rem;color:#5A564E;margin-top:1rem;max-width:40ch}
+</style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to the work</a>
 
-<header class="top">
-  <span class="mark">Mohammed Gaussimi</span>
-  <a class="mail" href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a>
+<header class="site-header" id="header">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Gaussimi, home">
+      <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M4 24h24" stroke="#C05F2C" stroke-width="2.4"/>
+        <path d="M9 24V13l7-5 7 5v11" stroke="#F4EFE6" stroke-width="2.4" stroke-linejoin="round"/>
+      </svg>
+      <span>Gaussimi<small>Websites for small business</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">The work</a>
+      <a href="#price">Price</a>
+    </nav>
+    <div class="bar-right">
+      <a class="btn btn-primary" href="mailto:guassimimohamed35@gmail.com?subject=A%20website">Email me</a>
+    </div>
+  </div>
 </header>
 
-<main>
+<main id="top" class="pf-top">
 
-<section class="hero">
-  <p class="label">Websites for small businesses</p>
-  <h1>One page,<br>five days,<br><span class="num">$180</span>.</h1>
-  <p class="lede">I build one-page websites by hand, one at a time: what the business does, what it costs, when it is open, and a button that calls. Built in English for owners in the United States.</p>
-  <p class="cta"><a class="btn" href="mailto:guassimimohamed35@gmail.com?subject=A%20website">Email me</a><a class="go" href="#work">See the work</a></p>
-</section>
-
-<figure class="plate">
-  <div class="screen"><img src="shots/copper-spoon.jpg" alt="The Copper Spoon page as it renders on a phone: a dark screen with the restaurant name and the week's menu." width="780" height="1560"></div>
-  <figcaption>The Copper Spoon, Austin. Demo site, built in five days.</figcaption>
-</figure>
-
-<section class="work" id="work">
-  <p class="label">The work</p>
-  <h2 class="secthead">Six demo sites and seven rebuilt pages. Every picture below is the page as it renders, not a mock-up.</h2>
-
-  <article class="entry">
-    <div class="meta">
-      <span class="n">01</span>
-      <h3>The Copper Spoon</h3>
-      <p class="place">Restaurant · Austin, Texas</p>
-      <p class="desc">The week's menu with prices, then a table request that arrives as an email the kitchen can answer. Dark, because the room is dark.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/copper-spoon/">See the page</a>
+  <section class="pf-hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Portfolio · 2026</p>
+      <h1 class="display reveal" data-d="1" style="margin-top:1.2rem">Five pages.<br><span class="thin">One standard.</span></h1>
+      <p class="lead reveal" data-d="2" style="margin-top:1.4rem;font-size:clamp(1rem,.95rem + .3vw,1.16rem);color:rgba(244,239,230,.78)">One-page websites for small businesses in the United States. What the business does, what it costs, when it is open, and a button that calls. Every page below is live: open one and it loads on your phone.</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a class="btn btn-primary" href="mailto:guassimimohamed35@gmail.com?subject=A%20website">Ask for a page for your business
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#work">See the five</a>
+      </div>
+      <div class="pf-meta reveal" data-d="3">
+        <span><i></i>One page, five days</span>
+        <span><i></i>$180, or $320 for three</span>
+        <span><i></i>Built for a phone screen first</span>
+      </div>
     </div>
-    <div class="screen"><img src="shots/copper-spoon.jpg" alt="The Copper Spoon page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
+  </section>
 
-  <article class="entry">
-    <div class="meta">
-      <span class="n">02</span>
-      <h3>Fade Room</h3>
-      <p class="place">Barbershop · Columbus, Ohio</p>
-      <p class="desc">Four chairs, no bookings. The prices sit on a black board, the way they sit on the wall, and the hours are one tap from the top.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/fade-room/">See the page</a>
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span>Roofing<b></b>Restaurant<b></b>Dental<b></b>Gardens<b></b>Auto repair<b></b>Roofing<b></b>Restaurant<b></b>Dental<b></b>Gardens<b></b>Auto repair<b></b></span>
+      <span>Roofing<b></b>Restaurant<b></b>Dental<b></b>Gardens<b></b>Auto repair<b></b>Roofing<b></b>Restaurant<b></b>Dental<b></b>Gardens<b></b>Auto repair<b></b></span>
     </div>
-    <div class="screen"><img src="shots/fade-room.jpg" alt="Fade Room page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
-
-  <article class="entry">
-    <div class="meta">
-      <span class="n">03</span>
-      <h3>The Linden Inn</h3>
-      <p class="place">Inn · Hudson, New York</p>
-      <p class="desc">Ten rooms with nightly rates, breakfast included, and the walk from the train. A framed photograph instead of a slideshow.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/the-linden-inn/">See the page</a>
-    </div>
-    <div class="screen"><img src="shots/the-linden-inn.jpg" alt="The Linden Inn page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
-
-  <article class="entry">
-    <div class="meta">
-      <span class="n">04</span>
-      <h3>Marlowe &amp; Vine</h3>
-      <p class="place">Clothing shop · Portland, Oregon</p>
-      <p class="desc">A short rail, six makers, alterations in house. The prices hang off the list like swing tags, because that is how a shop marks them.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/marlowe-and-vine/">See the page</a>
-    </div>
-    <div class="screen"><img src="shots/marlowe-and-vine.jpg" alt="Marlowe and Vine page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
-
-  <article class="entry">
-    <div class="meta">
-      <span class="n">05</span>
-      <h3>Still Point</h3>
-      <p class="place">Yoga studio · Asheville, North Carolina</p>
-      <p class="desc">Twelve classes a week, drop-in prices, one arch of light at the top. Quiet on purpose, because the room is quiet.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/still-point/">See the page</a>
-    </div>
-    <div class="screen"><img src="shots/still-point.jpg" alt="Still Point page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
-
-  <article class="entry">
-    <div class="meta">
-      <span class="n">06</span>
-      <h3>Brightwater Dental</h3>
-      <p class="place">Dentist · Boise, Idaho</p>
-      <p class="desc">Treatments priced before insurance, Thursday until seven, and the cost of an emergency visit on the same screen as the phone number.</p>
-      <a class="see" href="https://gaussimiritag-ux.github.io/brightwater-dental/">See the page</a>
-    </div>
-    <div class="screen"><img src="shots/brightwater-dental.jpg" alt="Brightwater Dental page as it renders on a phone." width="780" height="1560" loading="lazy"></div>
-  </article>
-
-  <p class="fine">The six demo sites are businesses I invented, one for each trade, so there is something to look at before anyone has hired me. Photography is free-licence stock, credited in each project. Each one is a single page with no menu to get lost in.</p>
-</section>
-
-<section class="samples" id="samples">
-  <p class="label">Sample pages</p>
-  <h2 class="secthead">Seven real businesses, rebuilt without being asked.</h2>
-  <p class="lede small">Taken from what each business publishes on its own site, and rebuilt as one page. Each carries a notice at the top saying it is not their site, and any of them can have it taken down by asking.</p>
-  <ul class="list">
-    <li><a href="https://gaussimiritag-ux.github.io/peak-roofing/"><span class="ln">Peak Roofing</span><span class="lp">Roofing · Nampa, Idaho</span><span class="lx">15 MB rebuilt to 0.5 MB</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/adam-roe-painting/"><span class="ln">Adam Roe Painting</span><span class="lp">Painting · Meridian, Idaho</span><span class="lx">A cookie banner covered the first screen</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/m3-roofing/"><span class="ln">M3 Roofing and Exteriors</span><span class="lp">Roofing · Nampa, Idaho</span><span class="lx">Template code in the footer, gone</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/neat-neighbor/"><span class="ln">Neat Neighbor Cleaning</span><span class="lp">House cleaning · Boise, Idaho</span><span class="lx">A hero photograph that never loaded</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/emerald-roofing/"><span class="ln">Emerald Roofing Group</span><span class="lp">Roofing · Treasure Valley, Idaho</span><span class="lx">13 MB rebuilt to 0.5 MB</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/burris-lawn/"><span class="ln">Burris Lawn Co.</span><span class="lp">Lawn care · Boise, Idaho</span><span class="lx">The number pinned to every screen</span></a></li>
-    <li><a href="https://gaussimiritag-ux.github.io/gurr-brothers/"><span class="ln">Gurr Brothers Roofing</span><span class="lp">Roofing · Nampa, Idaho</span><span class="lx">A leak at midnight, the number first</span></a></li>
-  </ul>
-</section>
-
-<section class="price" id="price">
-  <p class="label">Price</p>
-  <h2 class="secthead">Two prices. No packages, no retainer.</h2>
-  <div class="twoprice">
-    <div><span class="pl">One page</span><span class="pv">$180</span><span class="pn">Delivered in five days.</span></div>
-    <div><span class="pl">Three pages</span><span class="pv">$320</span><span class="pn">For a business that needs more than one.</span></div>
   </div>
-  <p class="lede small">A page is written and built by hand: your services, your hours, your phone number, your photographs, and a button that calls you. It works on a phone, it loads in about a second, and it can sit on your own domain or on hosting I set up. You see it before anything goes live, and you pay after you have seen it.</p>
-</section>
 
-<section class="how" id="how">
-  <p class="label">How it works</p>
-  <h2 class="secthead">Three steps, all by email.</h2>
-  <ol class="steps">
-    <li><span class="sn">1</span><span>You email me and tell me the business, the town, and the phone number.</span></li>
-    <li><span class="sn">2</span><span>I ask a few questions and write the page. Nothing to install, no meeting, no call needed.</span></li>
-    <li><span class="sn">3</span><span>Five days later you get a link. You say yes, or you tell me what to change.</span></li>
-  </ol>
-</section>
+  <section class="pf-work" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">The work</p>
+          <h2 class="h2 reveal" style="margin-top:1rem">Five trades, one designer.</h2>
+        </div>
+        <p class="lead reveal" data-d="1">Each one is a single page with a photograph that does the talking, one headline, one button, and the prices or the hours where a customer looks for them first. Tap any of them.</p>
+      </div>
 
-<section class="about" id="about">
-  <p class="label">About</p>
-  <h2 class="secthead">One person, not an agency.</h2>
-  <p class="lede">I am Mohammed Gaussimi. I live in Guéliz, in Marrakech, Morocco, and I build small websites for small businesses, working in English with owners in the United States, by email.</p>
-  <p class="lede">The person who answers your email is the person who builds the page. That is the whole studio.</p>
-  <p class="cta"><a class="btn" href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></p>
-</section>
+      <article class="pf-item">
+        <a class="pf-shot reveal" href="https://gaussimiritag-ux.github.io/ridgeline/" aria-label="Open the Ridgeline Roofing page">
+          <img src="shots/ridgeline.webp" alt="The Ridgeline Roofing page on a phone: a house at dusk under a metal roof, with the headline A roof that holds up to Idaho." width="780" height="1688" loading="lazy">
+        </a>
+        <div class="reveal" data-d="1">
+          <span class="pf-n">01</span>
+          <h2>Ridgeline Roofing &amp; Exteriors</h2>
+          <p class="pf-type">Roofing · Boise, Idaho</p>
+          <p class="pf-desc">Tear-offs, standing-seam metal and storm repair. A free roof check, a written estimate, and a form that lands straight in the owner's inbox.</p>
+          <a class="pf-link" href="https://gaussimiritag-ux.github.io/ridgeline/">Open the page</a>
+        </div>
+      </article>
 
-<section class="note">
-  <p><strong>About these pages.</strong> The six demo sites are invented businesses: the names, addresses, phone numbers and prices are made up, and the photographs are free-licence stock with the source recorded in each project. The seven sample pages were built without being asked, for real businesses, from the information each business publishes on its own site. None of them is a client, and any of them can have their page taken down by asking.</p>
-  <p>There are no testimonials on this page, no client logos and no photographs of a team, because I have not had a paying client yet. The work is the argument.</p>
-</section>
+      <article class="pf-item">
+        <a class="pf-shot reveal" href="https://gaussimiritag-ux.github.io/harrow-and-rye/" aria-label="Open the Harrow and Rye page">
+          <img src="shots/harrow-and-rye.webp" alt="The Harrow and Rye page on a phone: a dining room at dusk with the wood oven lit, headline Dinner starts at the wood oven." width="780" height="1688" loading="lazy">
+        </a>
+        <div class="reveal" data-d="1">
+          <span class="pf-n">02</span>
+          <h2>Harrow &amp; Rye</h2>
+          <p class="pf-type">Restaurant · Providence, Rhode Island</p>
+          <p class="pf-desc">A twelve-table room with the week's menu and its prices, the hours, and a table request that reaches the kitchen.</p>
+          <a class="pf-link" href="https://gaussimiritag-ux.github.io/harrow-and-rye/">Open the page</a>
+        </div>
+      </article>
+
+      <article class="pf-item">
+        <a class="pf-shot reveal" href="https://gaussimiritag-ux.github.io/fernhill-gardens/" aria-label="Open the Fernhill Gardens page">
+          <img src="shots/fernhill-gardens.webp" alt="The Fernhill Gardens page on a phone: a stone patio above a mountain valley at golden hour, headline Gardens that get better with age." width="780" height="1688" loading="lazy">
+        </a>
+        <div class="reveal" data-d="1">
+          <span class="pf-n">03</span>
+          <h2>Fernhill Gardens</h2>
+          <p class="pf-type">Garden design · Asheville, North Carolina</p>
+          <p class="pf-desc">Design, stonework and planting, with the four steps written out and a fixed price once the plan is signed.</p>
+          <a class="pf-link" href="https://gaussimiritag-ux.github.io/fernhill-gardens/">Open the page</a>
+        </div>
+      </article>
+
+      <article class="pf-item">
+        <a class="pf-shot reveal" href="https://gaussimiritag-ux.github.io/rivet-auto/" aria-label="Open the Rivet Auto Works page">
+          <img src="shots/rivet-auto.webp" alt="The Rivet Auto Works page on a phone: a car on a lift in a workshop, headline The quote is the bill." width="780" height="1688" loading="lazy">
+        </a>
+        <div class="reveal" data-d="1">
+          <span class="pf-n">04</span>
+          <h2>Rivet Auto Works</h2>
+          <p class="pf-type">Auto repair · Columbus, Ohio</p>
+          <p class="pf-desc">Brakes, diagnostics and tyres, sold on one promise: the estimate you approve is the bill you get.</p>
+          <a class="pf-link" href="https://gaussimiritag-ux.github.io/rivet-auto/">Open the page</a>
+        </div>
+      </article>
+
+      <article class="pf-item">
+        <a class="pf-shot reveal" href="https://gaussimiritag-ux.github.io/alder-dental/" aria-label="Open the Alder Dental page">
+          <img src="shots/alder-dental.webp" alt="The Alder Dental page on a phone: a treatment room with a chair by the window, headline No lecture, just a plan you can read." width="780" height="1688" loading="lazy">
+        </a>
+        <div class="reveal" data-d="1">
+          <span class="pf-n">05</span>
+          <h2>Alder Dental</h2>
+          <p class="pf-type">Dental practice · Madison, Wisconsin</p>
+          <p class="pf-desc">Cleanings, crowns and same-day emergencies, with the cash price of each visit printed on the page.</p>
+          <a class="pf-link" href="https://gaussimiritag-ux.github.io/alder-dental/">Open the page</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="price">
+    <div class="pf-price reveal">
+      <div class="in">
+        <div>
+          <p class="eyebrow">Price</p>
+          <h2>One page,<br>five days, <em>$180</em>.</h2>
+          <p>I build it, you look at it, and you only pay once you have seen the page with your own business on it.</p>
+          <a class="btn" href="mailto:guassimimohamed35@gmail.com?subject=A%20website%20for%20my%20business">Email me
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div>
+          <ul class="pf-list">
+            <li>One page: what you do, what it costs, when you are open, and a button that calls</li>
+            <li>Built for the phone first, because that is where the call comes from</li>
+            <li>Your photographs and your words, not a template with the name swapped</li>
+            <li>Live in five days, on your own address</li>
+            <li>Three pages, $320, for a business with more than one thing to sell</li>
+          </ul>
+          <p class="pf-note">Email me the trade and the town and I will send back a page for your business before you pay anything.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer class="foot">
-  <div class="frow">
-    <div><div class="fmark">Mohammed Gaussimi</div><div class="fine">Guéliz, Marrakech, Morocco · works in English</div></div>
-    <div class="fine"><a href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:1rem">
+          <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M4 24h24" stroke="#C05F2C" stroke-width="2.4"/>
+            <path d="M9 24V13l7-5 7 5v11" stroke="#F4EFE6" stroke-width="2.4" stroke-linejoin="round"/>
+          </svg>
+          <span>Gaussimi<small>Websites for small business</small></span>
+        </a>
+        <p style="max-width:34ch;color:var(--muted)">One-page websites for trades and small businesses in the United States. Written and built by Mohammed Gaussimi.</p>
+      </div>
+      <div>
+        <h4>Talk to me</h4>
+        <a href="mailto:guassimimohamed35@gmail.com">guassimimohamed35@gmail.com</a>
+        <p>Replies within a day, US mornings</p>
+      </div>
+      <div>
+        <h4>More</h4>
+        <a href="previous.html">Older demos and sample pages</a>
+        <a href="#price">Price</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Mohammed Gaussimi</span>
+      <span>Every business on this page is invented and every photograph is AI-generated, so there is something to look at before anyone has hired me. None of them is a real client.</span>
+    </div>
   </div>
 </footer>
 
+<script src="assets/demo.js"></script>
 </body>
 </html>
