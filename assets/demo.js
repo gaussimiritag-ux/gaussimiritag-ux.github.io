@@ -37,6 +37,8 @@
   }
 
   var counters = document.querySelectorAll("[data-count]");
+  /* the number is correct from first paint; the count-up below is only decoration */
+  counters.forEach(function (el) { el.textContent = el.getAttribute("data-count"); });
   function runCounter(el) {
     var target = parseInt(el.getAttribute("data-count"), 10) || 0;
     if (reduce) { el.textContent = String(target); return; }
